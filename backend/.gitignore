@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+env/
+
+# Secret keys — NEVER upload this
+.env
+
+# Database file — contains your data
+*.db
+*.sqlite3
+
+# Uploaded files — can be large and private
+uploads/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

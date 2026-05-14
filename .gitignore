@@ -1,0 +1,32 @@
+# Virtual environment
+venv/
+env/
+
+# Secret files
+.env
+.env.local
+
+# Database
+*.db
+*.sqlite3
+
+# Uploads folder
+uploads/
+
+# Node modules
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
